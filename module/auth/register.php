@@ -25,7 +25,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             }
         } catch (Throwable $e) {
             error_log($e->getMessage());
-            $pesan = "Terjadi kesalahan pada proses registrasi.";
+            $pesan = "Terjadi kesalahan pada proses registrasi." . $e->getMessage();
         }
     }
 }

@@ -16,6 +16,7 @@ $routeKey = $module . "/" . $page;
 
 $routes = [
     "dashboard/index" => __DIR__ . "/module/dashboard/index.php",
+    "admin/kelola" => __DIR__ . "/module/admin/kelola.php",
     "artikel/index" => __DIR__ . "/module/artikel/index.php",
     "artikel/add" => __DIR__ . "/module/artikel/tambah.php",
     "artikel/edit" => __DIR__ . "/module/artikel/ubah.php",
